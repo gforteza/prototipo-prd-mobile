@@ -1,0 +1,3 @@
+cd /Users/gustavo.forteza/prototipo-prd-mobile
+git remote add origin https://github.com/SEU_USUARIO/prototipo-prd-mobile.git
+git push -u origin main
